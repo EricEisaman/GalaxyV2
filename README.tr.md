@@ -84,4 +84,8 @@ npm run preview
 
 Arayüz React, sahne Three.js ve React Three Fiber ile çalışır. Vite çıktıyı `dist/` dizinine üretir. GitHub Pages derlenmiş çıktıyı `gh-pages` dalından sunar. [Galaksi modeli](src/model.js) · [3B sahne](src/Scene.jsx) · [Ayar paneli](src/Inspector.jsx)
 
-Kod [MIT](LICENSE) lisanslıdır. [DM Sans](assets/dm-sans-OFL.txt) yazı tipi SIL Open Font lisansıyla dağıtılır.
+Kod [GNU GPL v3.0](LICENSE) lisanslıdır. [DM Sans](assets/dm-sans-OFL.txt) yazı tipi SIL Open Font lisansıyla dağıtılır.
+
+## Lisans
+
+Bu sürümde bize ait kod ve özgün içerik [GNU GPL v3.0](LICENSE) (GPL-3.0-only) altında yayımlanır. Üçüncü taraf kod, yazı tipleri, görseller, veriler ve marka öğeleri kendi lisans ve atıflarına tabidir. [Önceki lisans ve telif bildirimi](licenses/previous-license.txt).

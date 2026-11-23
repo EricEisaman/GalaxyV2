@@ -8,7 +8,7 @@
 
 ![React 18](https://img.shields.io/badge/React-18-263650?style=flat-square)
 ![Three.js](https://img.shields.io/badge/Three.js-WebGL-263650?style=flat-square)
-[![MIT](https://img.shields.io/badge/License-MIT-9ab7ff?style=flat-square)](LICENSE)
+[![GPL-3.0-only](https://img.shields.io/badge/License-GPL--3.0-9ab7ff?style=flat-square)](LICENSE)
 
 [![GalaxyV2 with a full-screen Milky Way and its evolution timeline](assets/samanyolu.jpg)](https://hfatih.github.io/GalaxyV2/)
 
@@ -89,3 +89,7 @@ npm run preview
 React renders the studio. Three.js and React Three Fiber render the scene. Vite builds the site into `dist/`. GitHub Pages serves that compiled output from the `gh-pages` branch. [Galaxy model](src/model.js) · [3D scene](src/Scene.jsx) · [Settings panel](src/Inspector.jsx)
 
 The code is [MIT licensed](LICENSE). The bundled [DM Sans](assets/dm-sans-OFL.txt) fonts use the SIL Open Font License.
+
+## License
+
+Project-owned code and original material in this revision are licensed under [GNU GPL v3.0](LICENSE) (GPL-3.0-only). Third-party code, fonts, imagery, data, and brand assets retain their own terms and attributions. [Previous license and copyright notice](licenses/previous-license.txt).
